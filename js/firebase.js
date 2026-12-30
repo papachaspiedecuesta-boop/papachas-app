@@ -1,9 +1,8 @@
-// Reemplaza estos valores con los de tu proyecto de Firebase
 export const firebaseConfig = {
-  apiKey: "TU_API_KEY",
-  authDomain: "TU_PROYECTO.firebaseapp.com",
-  projectId: "TU_PROYECTO",
-  storageBucket: "TU_PROYECTO.appspot.com",
-  messagingSenderId: "TU_ID",
-  appId: "TU_APP_ID"
+  apiKey: "AIzaSyCB3yfg2Eq322yrFASgJKkLTOJbyAO7FXw",
+  authDomain: "papachas-9ca06.firebaseapp.com",
+  projectId: "papachas-9ca06",
+  storageBucket: "papachas-9ca06.firebasestorage.app",
+  messagingSenderId: "279338131685",
+  appId: "1:279338131685:web:7bdcf912e012d00b58b40c"
 };
